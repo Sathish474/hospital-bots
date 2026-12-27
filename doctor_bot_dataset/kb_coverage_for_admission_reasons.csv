@@ -1,0 +1,75 @@
+reason_for_admission,admissions,kb_topic,kb_source,kb_qa_pairs,match_score,covered
+Childbirth - vaginal delivery,1148,Childbirth,MedlinePlus Health Topics,1,1.0,Yes
+Sprain,727,Sprains and Strains,MedlinePlus Health Topics,1,1.0,Yes
+Laceration - injury,703,Wounds and Injuries,MedlinePlus Health Topics,1,1.0,Yes
+Fracture of bone,691,Fractures,MedlinePlus Health Topics,1,1.0,Yes
+Overdose,639,Drug Abuse,MedlinePlus Health Topics,1,1.0,Yes
+Dependent drug abuse,543,Drug Abuse,MedlinePlus Health Topics,1,1.0,Yes
+Non-small cell carcinoma of lung TNM stage 1,422,Lung Cancer,National Cancer Institute (cancer.gov),29,1.0,Yes
+Concussion injury of brain,358,Concussion,MedlinePlus Health Topics,1,1.0,Yes
+Injury of neck,232,Neck Injuries and Disorders,MedlinePlus Health Topics,1,1.0,Yes
+Burn injury,222,Burns,MedlinePlus Health Topics,1,1.0,Yes
+Childbirth - caesarean section,198,Cesarean Section,MedlinePlus Health Topics,1,1.0,Yes
+Asthma,194,Asthma,Genetic and Rare Diseases Information Center,10,1.0,Yes
+Gingivitis,181,Gum Disease,MedlinePlus Health Topics,1,1.0,Yes
+Acute infective cystitis,133,Urinary Tract Infections,MedlinePlus Health Topics,10,1.0,Yes
+Sterilization requested,112,Tubal Ligation,MedlinePlus Health Topics,1,1.0,Yes
+Myocardial infarction,109,Heart Attack,MedlinePlus Health Topics,28,1.0,Yes
+Primary small cell malignant neoplasm of lung TNM stage 1,108,Lung Cancer,National Cancer Institute (cancer.gov),29,1.0,Yes
+History of coronary artery bypass grafting,108,Coronary Artery Disease,MedlinePlus Health Topics,1,1.0,Yes
+Childbirth - preterm delivery,96,Childbirth,MedlinePlus Health Topics,1,1.0,Yes
+Injury of knee,96,Knee Injuries and Disorders,MedlinePlus Health Topics,1,1.0,Yes
+Awaiting transplantation of kidney,83,Kidney Transplantation,MedlinePlus Health Topics,1,1.17,Yes
+Disease caused by severe acute respiratory syndrome coronavirus 2,75,Coronavirus Infections,MedlinePlus Health Topics,1,1.0,Yes
+Acute allergic reaction,75,Allergy,MedlinePlus Health Topics,1,1.0,Yes
+Sleep disorder,73,Sleep Disorders,MedlinePlus Health Topics,1,1.0,Yes
+Abnormal findings diagnostic imaging heart+coronary circulat,68,Coronary Artery Disease,MedlinePlus Health Topics,1,1.0,Yes
+Impacted molars,67,Tooth Disorders,MedlinePlus Health Topics,1,1.0,Yes
+Chronic congestive heart failure,63,Heart Failure,MedlinePlus Health Topics,28,1.0,Yes
+Chronic intractable migraine without aura,61,Migraine,MedlinePlus Health Topics,5,0.83,Yes
+Chronic pain,58,Chronic Pain,MedlinePlus Health Topics,5,1.5,Yes
+Childhood asthma,51,Asthma,Genetic and Rare Diseases Information Center,10,1.0,Yes
+Seizure disorder,44,Seizures,MedlinePlus Health Topics,1,1.0,Yes
+Sepsis,43,Sepsis,MedlinePlus Health Topics,1,1.0,Yes
+Appendicitis,41,Appendicitis,MedlinePlus Health Topics,1,1.0,Yes
+Malignant neoplasm of breast,37,Breast Cancer,National Cancer Institute (cancer.gov),53,1.0,Yes
+Overlapping malignant neoplasm of colon,32,Colorectal Cancer,National Cancer Institute (cancer.gov),29,1.0,Yes
+Aortic valve stenosis,30,Heart Valve Diseases,MedlinePlus Health Topics,1,1.0,Yes
+Cerebrovascular accident,27,Stroke,MedlinePlus Health Topics,35,1.0,Yes
+Tubal pregnancy,25,Pregnancy,MedlinePlus Health Topics,1,1.0,Yes
+Injury of medial collateral ligament of knee,24,Knee Injuries and Disorders,MedlinePlus Health Topics,1,1.0,Yes
+Rupture of patellar tendon,22,Sports Injuries,MedlinePlus Health Topics,1,1.0,Yes
+Pneumonia,18,Pneumonia,MedlinePlus Health Topics,8,1.0,Yes
+Injury of anterior cruciate ligament,18,Sports Injuries,MedlinePlus Health Topics,1,1.0,Yes
+Traumatic dislocation of temporomandibular joint,18,Temporomandibular Joint Dysfunction,MedlinePlus Health Topics,1,0.4,Yes
+Malignant neoplasm of colon,18,Colorectal Cancer,National Cancer Institute (cancer.gov),29,1.0,Yes
+Primary fibromyalgia syndrome,18,3-M syndrome,Genetics Home Reference,5,0.83,Yes
+Pulmonary emphysema,14,Emphysema,MedlinePlus Health Topics,1,1.0,Yes
+Suspected lung cancer,14,Lung Cancer,National Cancer Institute (cancer.gov),29,1.0,Yes
+Traumatic injury of spinal cord and/or vertebral column,13,Spinal Cord Injury,NINDS,4,1.0,Yes
+Fracture of mandible,12,Fractures,MedlinePlus Health Topics,1,1.0,Yes
+Awaiting transplantation of bone marrow,12,Bone Marrow Transplantation,MedlinePlus Health Topics,1,1.25,Yes
+Aortic valve regurgitation,12,Heart Valve Diseases,MedlinePlus Health Topics,1,1.0,Yes
+Leukemia disease,10,Leukemia,MedlinePlus Health Topics,22,1.0,Yes
+Gunshot wound,10,,,0,0.0,No
+Acute cholecystitis,9,Urinary Tract Infections,MedlinePlus Health Topics,10,1.0,Yes
+Injury of tendon of the rotator cuff of shoulder,6,Sports Injuries,MedlinePlus Health Topics,1,1.0,Yes
+Chronic obstructive bronchitis,6,COPD,MedlinePlus Health Topics,16,1.0,Yes
+Chronic kidney disease stage 1,6,Chronic Kidney Disease,MedlinePlus Health Topics,1,1.0,Yes
+Primary malignant neoplasm of colon,6,Colorectal Cancer,National Cancer Institute (cancer.gov),29,1.0,Yes
+Ischemic heart disease,5,Coronary Heart Disease,NHLBI,7,0.5,Yes
+Chronic kidney disease stage 2,5,Chronic Kidney Disease,MedlinePlus Health Topics,1,1.0,Yes
+Chronic kidney disease stage 3,4,Chronic Kidney Disease,MedlinePlus Health Topics,1,1.0,Yes
+Multiple myeloma,4,Multiple Myeloma,MedlinePlus Health Topics,1,1.5,Yes
+History of artificial joint,4,Prosthetic joint infection,Genetic and Rare Diseases Information Center,1,0.4,Yes
+Chronic kidney disease stage 4,3,Chronic Kidney Disease,MedlinePlus Health Topics,1,1.0,Yes
+Pyelonephritis,3,Urinary Tract Infections,MedlinePlus Health Topics,10,1.0,Yes
+Essential hypertension,2,High Blood Pressure,MedlinePlus Health Topics,27,1.0,Yes
+Neuropathy due to type 2 diabetes mellitus,2,Diabetes,MedlinePlus Health Topics,20,1.0,Yes
+Acute respiratory failure,2,Respiratory Failure,MedlinePlus Health Topics,7,1.5,Yes
+Alzheimer's disease,2,Alzheimer disease,Genetic and Rare Diseases Information Center,6,1.5,Yes
+Metabolic syndrome X,1,Metabolic Syndrome,MedlinePlus Health Topics,8,1.5,Yes
+End-stage renal disease,1,Kidney Failure,MedlinePlus Health Topics,1,0.67,Yes
+Hypertriglyceridemia,1,,,0,0.2,No
+Acute myeloid leukemia,1,Acute Myeloid Leukemia,MedlinePlus Health Topics,1,1.5,Yes
+Hyperlipidemia,1,Cholesterol,MedlinePlus Health Topics,1,0.5,Yes

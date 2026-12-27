@@ -1,0 +1,60 @@
+file,column,origin,how_it_was_made
+admissions.csv,admission_id,Dummy,"Unique stay id (ADM000001…), ordered by admit time."
+admissions.csv,patient_id,Dummy,Readable patient id (P00001…) replacing Synthea's UUID; joins to patients.csv.
+admissions.csv,admission_type,Derived,"Inpatient if the stay contains a Synthea inpatient encounter, an ED visit lasted over 24 h, or it is a childbirth; else Emergency (ED visit, treated and released)."
+admissions.csv,admission_source,Derived,"Emergency department if the inpatient stay began in the ED, lasted >24 h in the ED, or is for an acute condition (MI, sepsis, stroke, fracture, injury, overdose …: rule-based); Labour & delivery for childbirth; Elective / planned for other inpatient stays; Walk-in / ambulance for ED-only visits."
+admissions.csv,admit_datetime,Synthea,"START of the first encounter in the stay (simulated date, UTC). Window: 2021-01-01 to 2025-12-31."
+admissions.csv,discharge_datetime,Synthea,STOP of the last encounter in the stay. Back-to-back encounters (e.g. ED → ward → ICU) starting within 6 h are merged into one stay.
+admissions.csv,length_of_stay_hours,Derived,"discharge_datetime − admit_datetime, in hours."
+admissions.csv,los_basis,Derived,"Where the length of stay comes from: 'Synthea encounter times', or 'Illustrative typical delivery stay' for childbirth (Synthea logs births as 1-hour encounters, so 36–60 h vaginal / 72–96 h caesarean was assigned), or 'Illustrative typical stroke stay' (72–120 h) for strokes treated with tPA + thrombectomy, which Synthea logs as a same-day ED visit."
+admissions.csv,length_of_stay_days,Derived,"Billable days: ceil(hours / 24), minimum 1 for Inpatient; 0 for Emergency."
+admissions.csv,age_at_admission,Derived,Whole years between patient BIRTHDATE (Synthea) and admit_datetime.
+admissions.csv,gender,Synthea,M / F from Synthea patients.
+admissions.csv,reason_for_admission,Synthea,"Synthea encounter REASONDESCRIPTION; if missing/generic, the first '(disorder)' diagnosis recorded at the stay; childbirth stays relabelled from the delivery procedure (vaginal / caesarean). ED visits with no clinical reason (routine screenings) are excluded."
+admissions.csv,reason_snomed_code,Synthea,SNOMED CT code of the reason.
+admissions.csv,admission_procedure,Synthea,"Synthea encounter description of the main encounter (e.g. 'Emergency room admission', 'Admission to intensive care unit')."
+admissions.csv,department,Derived,"Keyword rules on reason + encounter type (Cardiology, Obstetrics, Orthopedics, …); falls back to Emergency Medicine / General Medicine."
+admissions.csv,icu_stay,Derived,Yes if any encounter in the stay is an intensive-care admission.
+admissions.csv,icu_days,Derived,"ceil(ICU hours / 24), capped at length_of_stay_days."
+admissions.csv,physician_id,Derived,"Attending physician (DR0001…), assigned round-robin within the department roster; joins to physicians.csv."
+admissions.csv,attending_physician,Synthea,Synthetic clinician name from Synthea providers (digits removed).
+admissions.csv,hospital,Illustrative,Single fictional hospital: Synthetica General Hospital.
+admissions.csv,insurance,Synthea,"Synthea payer at the main encounter (Medicare, Medicaid, commercial names, NO_INSURANCE)."
+admissions.csv,clinical_charges,Synthea,"Sum of Synthea TOTAL_CLAIM_COST for the stay's encounters (USD): procedures, meds, encounter fees."
+admissions.csv,room_charges,Illustrative,"Room & board added because Synthea does not bill per night: Ward $1,800/day, ICU $4,500/day × length_of_stay_days. 0 for Emergency."
+admissions.csv,bill_amount,Derived,clinical_charges + room_charges (USD).
+admissions.csv,insurance_paid,Derived,bill_amount × (Synthea PAYER_COVERAGE / TOTAL_CLAIM_COST) for the stay.
+admissions.csv,patient_paid,Derived,bill_amount − insurance_paid.
+admissions.csv,discharge_status,Derived,"Died in hospital if the Synthea DEATHDATE falls within the stay; Transferred to another hospital for ED cases needing a trauma / burn / higher-level centre (hip fracture, gunshot wound, spinal cord injury, full-thickness burn, respiratory failure: rule-based); else Discharged home (Inpatient) / Treated and released (Emergency)."
+admissions.csv,readmitted_within_30_days,Derived,Yes if the same patient has another Inpatient stay starting ≤30 days after this Inpatient discharge.
+patients.csv,patient_id,Dummy,Readable id; only patients with ≥1 stay in 2021–2025 are included.
+patients.csv,first_name / last_name,Synthea,Synthetic names (Synthea's numeric suffixes removed). Not real people.
+patients.csv,"gender, birth_date, death_date, race, ethnicity, city, county, state",Synthea,Synthea demographics (Massachusetts population model).
+patients.csv,marital_status,Synthea,Synthea MARITAL code expanded (M/S/D/W).
+patients.csv,age_at_2025_12_31_or_death,Derived,"Age on 31 Dec 2025, or at death if earlier."
+patients.csv,insurance_at_first_admission,Synthea,Payer on the patient's first stay in the window.
+patients.csv,total_admissions_2021_2025,Derived,Count of rows in admissions.csv for the patient.
+physicians.csv,"physician_id, name, gender",Synthea,"Synthetic Synthea providers, 6 per department."
+physicians.csv,department,Derived,Department each physician is rostered to.
+physicians.csv,admissions_handled,Derived,Number of stays they attended.
+admission_diagnoses.csv,*,Synthea,"Every Synthea condition recorded at an encounter belonging to a stay (SNOMED code, diagnosis, onset, resolved date)."
+patient_conditions.csv,*,Synthea,"Lifetime problem list for each patient (disorders + key findings like BMI, prediabetes, anemia); status Active if no stop date."
+admission_procedures.csv,*,Synthea,"Procedures performed during a stay, with SNOMED code, reason and Synthea base cost (USD)."
+medications.csv,*,Synthea,"Medications active since 2016 for these patients; admission_id filled if ordered during a stay. RxNorm code, product, dispenses, total cost."
+medications.csv,generic_name,Derived,"Active ingredient(s) parsed from the RxNorm product name, joined with ' / '."
+allergies.csv,*,Synthea,"Synthea allergies with type, category, reaction, severity."
+drug_lookup.csv,"generic_name, rxnorm_codes, example_product",Synthea,Distinct drugs in medications.csv.
+drug_lookup.csv,patients_prescribed / prescribed_during_stays,Derived,Usage counts in this dataset.
+drug_lookup.csv,openfda_label_query,openFDA,"Ready-to-call openFDA drug label API URL (first ingredient). Call at run-time for indications, warnings, interactions, dosing. Free; add &api_key=… for higher limits."
+clinical_notes.csv,"note_id, admission_id, patient_id",Dummy,Note id (N0000001…) and join keys.
+clinical_notes.csv,note_type,Derived,"ED Provider Note (1 per ED visit); for inpatient stays: Admission H&P, Delivery Note / Procedure-Operative Note, ICU Transfer Note, one Progress Note per hospital day, Discharge Summary (or Death Note + Death Summary)."
+clinical_notes.csv,note_datetime,Derived,"When the note was written: H&P 1–3 h after admit, progress notes each morning, op/delivery notes at the procedure time in Synthea, discharge summary just before discharge."
+clinical_notes.csv,"author_physician_id, author",Derived,Attending physician of the stay (joins to physicians.csv). Each physician has a consistent writing style (terse vs fuller).
+clinical_notes.csv,note_text,Illustrative,"Synthetic note generated by rules and templates (no AI model) in hurried doctor style (abbreviations, lower case, missing punctuation, occasional typos). Facts come from the record: age/sex, reason, specific diagnoses, procedures with their timestamps, meds given and prescribed, home meds, allergies, past history, smoking/alcohol/drug/housing history, ICU window, intubation/extubation, pressors, dialysis, outcome. Vitals and labs are Synthea values where recorded and clinically plausible, otherwise condition-typical. History wording, exam findings and other details not in the record come from condition-specific templates. Not real clinical documentation."
+clinical_notes.csv,note_words,Derived,Word count; total note volume scales with length of stay.
+medical_knowledge_base.csv,kb_id,Dummy,Row id for the QA pair (use as chunk id).
+medical_knowledge_base.csv,"source, source_url",MedQuAD,"Originating NIH site (MedlinePlus, GARD, GHR, NIDDK, NINDS, NHLBI, NCI, CDC, SeniorHealth) and page URL — cite in answers."
+medical_knowledge_base.csv,"topic, topic_category, synonyms",MedQuAD,"Focus of the document (disease/drug), category and alternative names."
+medical_knowledge_base.csv,"question_type, question, answer",MedQuAD,"Question type (symptoms, treatment, causes, …) and the NIH-authored answer text. RAG corpus."
+medical_knowledge_base.csv,answer_words,Derived,"Word count of the answer, useful for chunk sizing."
+kb_coverage_for_admission_reasons.csv,*,Derived,"Each admission reason, how often it occurs, and the best-matching knowledge-base topic (simple word match) — shows what the RAG can and can't answer."

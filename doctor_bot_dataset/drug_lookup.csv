@@ -1,0 +1,206 @@
+generic_name,rxnorm_codes,example_product,patients_prescribed,prescribed_during_stays,openfda_label_query
+sodium fluoride,1535362,sodium fluoride 0.0272 MG/MG Oral Gel,4108,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sodium+fluoride%22&limit=1
+acetaminophen,198440;209387;313782;313820,Acetaminophen 500 MG Oral Tablet,2706,2075,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22acetaminophen%22&limit=1
+ibuprofen,198405;206905;310965,Ibuprofen 200 MG Oral Tablet,1616,967,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ibuprofen%22&limit=1
+naproxen sodium,849574,Naproxen sodium 220 MG Oral Tablet,1316,679,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22naproxen+sodium%22&limit=1
+simvastatin,198211;312961;314231,Simvastatin 10 MG Oral Tablet,1076,17,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22simvastatin%22&limit=1
+amoxicillin / clavulanate,562251;562508;617296,Amoxicillin 250 MG / Clavulanate 125 MG Oral Tablet,1012,6,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22amoxicillin%22&limit=1
+nitroglycerin,198039;705129,Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray,907,91,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22nitroglycerin%22&limit=1
+metoprolol succinate,866412;866419;866427;866429;866436,24 HR metoprolol succinate 100 MG Extended Release Oral Tablet,870,34,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22metoprolol+succinate%22&limit=1
+lisinopril,197884;311353;311354;314076;314077,lisinopril 10 MG Oral Tablet,809,149,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22lisinopril%22&limit=1
+clopidogrel,309362;749196,Clopidogrel 75 MG Oral Tablet,807,56,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22clopidogrel%22&limit=1
+ethinyl estradiol / levonorgestrel,748879;749762,{7 (ethinyl estradiol 0.01 MG Oral Tablet) / 84 (ethinyl estradiol 0.03 MG / levonorgestrel 0.15 MG Oral Tablet) } Pack [Seasonique],784,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ethinyl+estradiol%22&limit=1
+norethindrone,748962;757594;831533,{28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day],767,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22norethindrone%22&limit=1
+hydrochlorothiazide,310798,Hydrochlorothiazide 25 MG Oral Tablet,670,102,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22hydrochlorothiazide%22&limit=1
+acetaminophen / hydrocodone bitartrate,856980;856987;857005,Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet,643,204,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22acetaminophen%22&limit=1
+acetaminophen / dextromethorphan hydrobromide / doxylamine succinate,1043400,Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution,592,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22acetaminophen%22&limit=1
+amlodipine,308136,amLODIPine 2.5 MG Oral Tablet,582,87,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22amlodipine%22&limit=1
+medroxyprogesterone acetate,1000126,1 ML medroxyprogesterone acetate 150 MG/ML Injection,578,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22medroxyprogesterone+acetate%22&limit=1
+penicillin v potassium,834061;834102,Penicillin V Potassium 500 MG Oral Tablet,571,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22penicillin+v+potassium%22&limit=1
+epinephrine,1870230,NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector,566,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22epinephrine%22&limit=1
+levonorgestrel,1605257;1856546;807283,levonorgestrel 0.000833 MG/HR Intrauterine System [Mirena],562,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22levonorgestrel%22&limit=1
+etonogestrel,389221,Etonogestrel 68 MG Drug Implant,494,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22etonogestrel%22&limit=1
+albuterol,2123111;245314;351136;351137;630208,albuterol 0.83 MG/ML Inhalation Solution,478,418,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22albuterol%22&limit=1
+drospirenone / ethinyl estradiol,748856,{24 (drospirenone 3 MG / ethinyl estradiol 0.02 MG Oral Tablet) / 4 (inert ingredients 1 MG Oral Tablet) } Pack [Yaz 28 Day],472,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22drospirenone%22&limit=1
+ethinyl estradiol / norgestimate,751905,{7 (ethinyl estradiol 0.035 MG / norgestimate 0.18 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.215 MG Oral Tablet) / 7 (ethinyl estradiol 0.035 MG / norgestimate 0.25 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Trinessa 28 Day],462,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ethinyl+estradiol%22&limit=1
+acetaminophen / oxycodone hydrochloride,1049221;1049625,Acetaminophen 325 MG / oxyCODONE Hydrochloride 5 MG Oral Tablet,455,225,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22acetaminophen%22&limit=1
+amoxicillin,308182;308192,Amoxicillin 500 MG Oral Tablet,433,75,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22amoxicillin%22&limit=1
+dienogest / estradiol valerate,978950,{5 (dienogest 2 MG / estradiol valerate 2 MG Oral Tablet) / 17 (dienogest 3 MG / estradiol valerate 2 MG Oral Tablet) / 2 (estradiol valerate 1 MG Oral Tablet) / 2 (estradiol valerate 3 MG Oral Tablet) / 2 (inert ingredients 1 MG Oral Tablet) } Pack [Natazia 28 Day],425,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22dienogest%22&limit=1
+insulin isophane human / insulin regular human,106892,insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin],377,136,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22insulin+isophane+human%22&limit=1
+heparin sodium porcine,1361048;1361226;1659263,1 ML heparin sodium  porcine 5000 UNT/ML Injection,350,192,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22heparin+sodium+porcine%22&limit=1
+tropicamide,313521,tropicamide 5 MG/ML Ophthalmic Solution,303,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tropicamide%22&limit=1
+day ethinyl estradiol / etonogestrel,1367439,21 DAY ethinyl estradiol 0.000625 MG/HR / etonogestrel 0.005 MG/HR Vaginal System [NuvaRing],297,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22day+ethinyl+estradiol%22&limit=1
+vitamin b12,2001499,Vitamin B12 5 MG/ML Injectable Solution,282,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22vitamin+b12%22&limit=1
+nitrofurantoin macrocrystals / nitrofurantoin monohydrate,1648755;1648756,nitrofurantoin  macrocrystals 25 MG / nitrofurantoin  monohydrate 75 MG Oral Capsule,264,45,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22nitrofurantoin+macrocrystals%22&limit=1
+aspirin,212033;243670;2563431,aspirin 81 MG Oral Tablet,256,212,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22aspirin%22&limit=1
+meperidine hydrochloride,861467,Meperidine Hydrochloride 50 MG Oral Tablet,255,157,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22meperidine+hydrochloride%22&limit=1
+cefazolin,1665060,cefazolin 2000 MG Injection,252,81,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cefazolin%22&limit=1
+rocuronium bromide,1234995,Rocuronium bromide 10 MG/ML Injectable Solution,248,80,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22rocuronium+bromide%22&limit=1
+propofol,1808217,100 ML Propofol 10 MG/ML Injection,248,80,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22propofol%22&limit=1
+ondansetron,1740467,2 ML Ondansetron 2 MG/ML Injection,248,89,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ondansetron%22&limit=1
+midazolam,311700,Midazolam 1 MG/ML Injectable Solution,238,78,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22midazolam%22&limit=1
+ferrous sulfate,310325,ferrous sulfate 325 MG Oral Tablet,236,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ferrous+sulfate%22&limit=1
+protamine sulfate usp,1796676,25 ML protamine sulfate (USP) 10 MG/ML Injection,235,71,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22protamine+sulfate+usp%22&limit=1
+ciprofloxacin,197511;309309,ciprofloxacin 500 MG Oral Tablet,231,34,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ciprofloxacin%22&limit=1
+metformin hydrochloride,860975,24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet,217,39,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22metformin+hydrochloride%22&limit=1
+alendronic acid,904419,Alendronic acid 10 MG Oral Tablet,217,23,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22alendronic+acid%22&limit=1
+loratadine,311372;665078,Loratadine 10 MG Oral Tablet,205,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22loratadine%22&limit=1
+prasugrel,855812,prasugrel 10 MG Oral Tablet,204,99,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22prasugrel%22&limit=1
+fentanyl,1735006;245134,10 ML Fentanyl 0.05 MG/ML Injection,191,18,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22fentanyl%22&limit=1
+oxycodone hydrochloride,1049504;1860154,Abuse-Deterrent 12 HR Oxycodone Hydrochloride 15 MG Extended Release Oral Tablet,187,69,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22oxycodone+hydrochloride%22&limit=1
+fexofenadine hydrochloride,997488;997501,Fexofenadine hydrochloride 30 MG Oral Tablet,185,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22fexofenadine+hydrochloride%22&limit=1
+ethinyl estradiol / norelgestromin,1534809,168 HR Ethinyl Estradiol 0.00146 MG/HR / norelgestromin 0.00625 MG/HR Transdermal System,173,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ethinyl+estradiol%22&limit=1
+fluticasone propionate,895996;896001;896006;896023,120 ACTUAT fluticasone propionate 0.044 MG/ACTUAT Metered Dose Inhaler [Flovent],170,3,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22fluticasone+propionate%22&limit=1
+isoflurane,542347,isoflurane 999 MG/ML Inhalation Solution,168,58,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22isoflurane%22&limit=1
+budesonide,349094;351109;616830,budesonide 0.25 MG/ML Inhalation Suspension,166,3,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22budesonide%22&limit=1
+tacrolimus,108515;1431987;1664463,1 ML tacrolimus 5 MG/ML Injection [Prograf],161,619,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tacrolimus%22&limit=1
+epoetin alfa,205923,1 ML Epoetin Alfa 4000 UNT/ML Injection [Epogen],159,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22epoetin+alfa%22&limit=1
+hydrocodone bitartrate,1860491,12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule,138,11,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22hydrocodone+bitartrate%22&limit=1
+diphenhydramine hydrochloride,1049630,diphenhydrAMINE Hydrochloride 25 MG Oral Tablet,138,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22diphenhydramine+hydrochloride%22&limit=1
+atorvastatin,259255;617310;617311;617312;617314,atorvastatin 10 MG Oral Tablet,136,51,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22atorvastatin%22&limit=1
+hydrocortisone,106258,Hydrocortisone 10 MG/ML Topical Cream,135,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22hydrocortisone%22&limit=1
+cephalexin,197454,cephalexin 500 MG Oral Tablet,131,26,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cephalexin%22&limit=1
+cefuroxime,309097,Cefuroxime 250 MG Oral Tablet,126,20,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cefuroxime%22&limit=1
+enoxaparin sodium,854228;854235;854252;854255,0.4 ML Enoxaparin sodium 100 MG/ML Prefilled Syringe,119,1010,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22enoxaparin+sodium%22&limit=1
+tramadol hydrochloride,835603,tramadol hydrochloride 50 MG Oral Tablet,116,3,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tramadol+hydrochloride%22&limit=1
+remifentanil,1729584,remifentanil 2 MG Injection,106,40,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22remifentanil%22&limit=1
+sulfamethoxazole / trimethoprim,198335,sulfamethoxazole 800 MG / trimethoprim 160 MG Oral Tablet,104,21,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sulfamethoxazole%22&limit=1
+galantamine,310436,Galantamine 4 MG Oral Tablet,100,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22galantamine%22&limit=1
+chlorpheniramine maleate,1363309;477045,Chlorpheniramine Maleate 2 MG/ML Oral Solution,96,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22chlorpheniramine+maleate%22&limit=1
+morphine sulfate,1728805;1732136,1 ML Morphine Sulfate 5 MG/ML Injection,95,69,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22morphine+sulfate%22&limit=1
+fluticasone propionate / salmeterol,896209,60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler,94,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22fluticasone+propionate%22&limit=1
+prednisone,312615;312617,predniSONE 5 MG Oral Tablet,93,75,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22prednisone%22&limit=1
+cetirizine hydrochloride,1014676;1014678,cetirizine hydrochloride 5 MG Oral Tablet,91,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cetirizine+hydrochloride%22&limit=1
+piperacillin / tazobactam,1659131;1659149,piperacillin 4000 MG / tazobactam 500 MG Injection,89,146,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22piperacillin%22&limit=1
+acetaminophen / codeine phosphate,993770,Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet,85,7,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22acetaminophen%22&limit=1
+losartan potassium,979480;979485;979492,losartan potassium 25 MG Oral Tablet,81,18,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22losartan+potassium%22&limit=1
+ticagrelor,1116635,ticagrelor 90 MG Oral Tablet,76,54,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ticagrelor%22&limit=1
+vancomycin,1807510;1807513,vancomycin 1000 MG Injection,76,139,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22vancomycin%22&limit=1
+warfarin sodium,855332,Warfarin Sodium 5 MG Oral Tablet,69,16,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22warfarin+sodium%22&limit=1
+astemizole,197378,Astemizole 10 MG Oral Tablet,62,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22astemizole%22&limit=1
+donepezil hydrochloride / memantine hydrochloride,1599803,24 HR Donepezil hydrochloride 10 MG / Memantine hydrochloride 28 MG Extended Release Oral Capsule,62,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22donepezil+hydrochloride%22&limit=1
+furosemide,1719286;313988,Furosemide 40 MG Oral Tablet,58,805,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22furosemide%22&limit=1
+alfentanil,1723208,10 ML Alfentanil 0.5 MG/ML Injection,54,16,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22alfentanil%22&limit=1
+metoprolol tartrate,866511;866514;866516;866924,metoprolol tartrate 25 MG Oral Tablet,54,26,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22metoprolol+tartrate%22&limit=1
+alteplase,1804799,Alteplase 100 MG Injection,54,27,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22alteplase%22&limit=1
+carvedilol,200031;200032;200033;686924,carvedilol 25 MG Oral Tablet,51,11,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22carvedilol%22&limit=1
+insulin regular human,311034,insulin  regular  human 100 UNT/ML Injectable Solution,49,14,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22insulin+regular+human%22&limit=1
+digoxin,197604,Digoxin 0.125 MG Oral Tablet,48,6,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22digoxin%22&limit=1
+verapamil hydrochloride,897685,verapamil hydrochloride 80 MG Oral Tablet [Calan],48,6,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22verapamil+hydrochloride%22&limit=1
+naproxen,198014,Naproxen 500 MG Oral Tablet,46,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22naproxen%22&limit=1
+desflurane,562366,desflurane 1000 MG/ML Inhalation Solution,45,13,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22desflurane%22&limit=1
+oxaliplatin,1736776,10 ML oxaliplatin 5 MG/ML Injection,45,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22oxaliplatin%22&limit=1
+leucovorin,1803932,Leucovorin 100 MG Injection,45,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22leucovorin%22&limit=1
+diazepam,197591;309845,Diazepam 5 MG Oral Tablet,45,12,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22diazepam%22&limit=1
+sufentanil,1809104,5 ML SUFentanil 0.05 MG/ML Injection,42,13,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sufentanil%22&limit=1
+carbamazepine,308971,carbamazepine 20 MG/ML Oral Suspension [Tegretol],41,15,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22carbamazepine%22&limit=1
+doxycycline hyclate,1649987,doxycycline hyclate 100 MG,41,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22doxycycline+hyclate%22&limit=1
+bivalirudin,1997015,50 ML bivalirudin 5 MG/ML Injection,39,26,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22bivalirudin%22&limit=1
+sevoflurane,200243,sevoflurane 1000 MG/ML Inhalation Solution,38,9,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sevoflurane%22&limit=1
+clonazepam,204892,clonazePAM 0.25 MG Oral Tablet,36,11,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22clonazepam%22&limit=1
+levothyroxine sodium,966222,Levothyroxine Sodium 0.075 MG Oral Tablet,35,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22levothyroxine+sodium%22&limit=1
+paclitaxel,583214,PACLitaxel 100 MG Injection,34,2412,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22paclitaxel%22&limit=1
+rosuvastatin calcium,859419;859424;859747;859751;859753,rosuvastatin calcium 5 MG Oral Tablet,33,14,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22rosuvastatin+calcium%22&limit=1
+nicotine,198031,24 HR nicotine 0.292 MG/HR Transdermal System,33,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22nicotine%22&limit=1
+cisplatin,1736854,Cisplatin 50 MG Injection,30,3065,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cisplatin%22&limit=1
+tamoxifen,198240,Tamoxifen 10 MG Oral Tablet,29,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tamoxifen%22&limit=1
+atenolol,197379;197380;197381,atenolol 25 MG Oral Tablet,27,12,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22atenolol%22&limit=1
+norepinephrine,242969,4 ML Norepinephrine 1 MG/ML Injection,26,110,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22norepinephrine%22&limit=1
+pravastatin sodium,904467;904475;904481,pravastatin sodium 40 MG Oral Tablet,25,10,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22pravastatin+sodium%22&limit=1
+allopurinol,197319,Allopurinol 100 MG Oral Tablet,24,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22allopurinol%22&limit=1
+terfenadine,141918,Terfenadine 60 MG Oral Tablet,22,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22terfenadine%22&limit=1
+leuprolide acetate,752899,0.25 ML Leuprolide Acetate 30 MG/ML Prefilled Syringe,22,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22leuprolide+acetate%22&limit=1
+docetaxel,1860480,1 ML DOCEtaxel 20 MG/ML Injection,22,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22docetaxel%22&limit=1
+atomoxetine,608139,atomoxetine 100 MG Oral Capsule,21,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22atomoxetine%22&limit=1
+fosfomycin,808917,fosfomycin 3000 MG Granules for Oral Solution,21,3,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22fosfomycin%22&limit=1
+buprenorphine / naloxone,351266,buprenorphine 2 MG / naloxone 0.5 MG Sublingual Tablet,19,6,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22buprenorphine%22&limit=1
+proparacaine hydrochloride,1191013,proparacaine hydrochloride 5 MG/ML Ophthalmic Solution,19,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22proparacaine+hydrochloride%22&limit=1
+hydrochlorothiazide / lisinopril,197885;197886;197887,hydrochlorothiazide 25 MG / lisinopril 20 MG Oral Tablet,18,9,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22hydrochlorothiazide%22&limit=1
+hydrochlorothiazide / losartan potassium,979464;979468;979471,hydrochlorothiazide 12.5 MG / losartan potassium 100 MG Oral Tablet,17,7,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22hydrochlorothiazide%22&limit=1
+fluoxetine,310385,FLUoxetine 20 MG Oral Capsule,16,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22fluoxetine%22&limit=1
+sodium chloride,313002,Sodium Chloride 9 MG/ML Injectable Solution,15,9,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sodium+chloride%22&limit=1
+bevacizumab,1657066,4 ML bevacizumab 25 MG/ML Injection,14,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22bevacizumab%22&limit=1
+methylphenidate hydrochloride,1091392,Methylphenidate Hydrochloride 20 MG Oral Tablet,14,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22methylphenidate+hydrochloride%22&limit=1
+cyclosporine modified,241834,cycloSPORINE  modified 100 MG Oral Capsule,13,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cyclosporine+modified%22&limit=1
+azithromycin,141962;212446;308460,Azithromycin 250 MG Oral Capsule,13,6,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22azithromycin%22&limit=1
+methotrexate,105585,Methotrexate 2.5 MG Oral Tablet,12,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22methotrexate%22&limit=1
+vasopressin usp,2103182,1 ML Vasopressin (USP) 20 UNT/ML Injection,12,96,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22vasopressin+usp%22&limit=1
+colchicine,197541,Colchicine 0.6 MG Oral Tablet,12,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22colchicine%22&limit=1
+propranolol hydrochloride,856448;856457;856460;856481;856519,24 HR propranolol hydrochloride 60 MG Extended Release Oral Capsule,11,5,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22propranolol+hydrochloride%22&limit=1
+valsartan,349199;349200;349201;349483,valsartan 320 MG Oral Tablet,11,3,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22valsartan%22&limit=1
+breath-actuated,1998774,Breath-Actuated 120 ACTUAT beclomethasone dipropionate 0.04 MG/ACTUAT Metered Dose Inhaler [Qvar],11,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22breath-actuated%22&limit=1
+ribociclib,1873983,ribociclib 200 MG Oral Tablet,11,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ribociclib%22&limit=1
+pregabalin,483438,pregabalin 100 MG Oral Capsule,11,10,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22pregabalin%22&limit=1
+sertraline,312938,Sertraline 100 MG Oral Tablet,10,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sertraline%22&limit=1
+milnacipran hydrochloride,833135,Milnacipran hydrochloride 100 MG Oral Tablet,9,3,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22milnacipran+hydrochloride%22&limit=1
+palbociclib,1601380,palbociclib 100 MG Oral Capsule,9,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22palbociclib%22&limit=1
+sacubitril / valsartan,1656356,sacubitril 97 MG / valsartan 103 MG Oral Tablet [Entresto],9,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22sacubitril%22&limit=1
+duloxetine,596926,duloxetine 20 MG Delayed Release Oral Capsule,9,5,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22duloxetine%22&limit=1
+hydrochlorothiazide / valsartan,200285;349353;636045,hydrochlorothiazide 25 MG / valsartan 320 MG Oral Tablet,8,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22hydrochlorothiazide%22&limit=1
+ramipril,198188;198189;261962,ramipril 10 MG Oral Capsule,8,1,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ramipril%22&limit=1
+hyaluronidase-oysk / trastuzumab-oysk,2119714,5 ML hyaluronidase-oysk 2000 UNT/ML / trastuzumab-oysk 120 MG/ML Injection,8,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22hyaluronidase-oysk%22&limit=1
+enalapril maleate,858804;858817,enalapril maleate 2.5 MG Oral Tablet,7,5,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22enalapril+maleate%22&limit=1
+irbesartan,200095;200096,irbesartan 150 MG Oral Tablet,7,4,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22irbesartan%22&limit=1
+bisoprolol fumarate / hydrochlorothiazide,854908;854916,bisoprolol fumarate 10 MG / hydrochlorothiazide 6.25 MG Oral Tablet,7,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22bisoprolol+fumarate%22&limit=1
+eptifibatide,200349,100 ML eptifibatide 0.75 MG/ML Injection,7,4,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22eptifibatide%22&limit=1
+lovastatin,197903;197904;197905,lovastatin 40 MG Oral Tablet,7,6,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22lovastatin%22&limit=1
+labetalol hydrochloride,896762;896766,labetalol hydrochloride 200 MG Oral Tablet,7,5,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22labetalol+hydrochloride%22&limit=1
+amlodipine / benazepril hydrochloride,898342;898346;898353;898356,amlodipine 10 MG / benazepril hydrochloride 20 MG Oral Capsule,6,3,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22amlodipine%22&limit=1
+nebivolol,751616;751623;827075,nebivolol 10 MG Oral Tablet [Bystolic],6,3,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22nebivolol%22&limit=1
+cefpodoxime,309078,cefpodoxime 200 MG Oral Tablet,6,1,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cefpodoxime%22&limit=1
+etoposide,226719,etoposide 100 MG Injection [Etopophos],6,653,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22etoposide%22&limit=1
+tirofiban,1737466,100 ML tirofiban 0.05 MG/ML Injection,5,4,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tirofiban%22&limit=1
+cyclophosphamide,1734919,Cyclophosphamide 1000 MG Injection,5,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cyclophosphamide%22&limit=1
+fulvestrant,727762,5 ML fulvestrant 50 MG/ML Prefilled Syringe,4,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22fulvestrant%22&limit=1
+exemestane,310261,exemestane 25 MG Oral Tablet,4,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22exemestane%22&limit=1
+lorazepam,238100,Lorazepam 2 MG/ML Injectable Solution,4,1,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22lorazepam%22&limit=1
+reteplase,763138,reteplase 10 UNT Injection,4,3,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22reteplase%22&limit=1
+epirubicin hydrochloride,1732186,100 ML Epirubicin Hydrochloride 2 MG/ML Injection,4,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22epirubicin+hydrochloride%22&limit=1
+benazepril hydrochloride,898687;898719,benazepril hydrochloride 40 MG Oral Tablet,4,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22benazepril+hydrochloride%22&limit=1
+abemaciclib,1946840,abemaciclib 100 MG Oral Tablet [Verzenio],4,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22abemaciclib%22&limit=1
+clindamycin,284215,clindamycin 300 MG Oral Capsule,4,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22clindamycin%22&limit=1
+ceftriaxone,1665021,ceftriaxone 1000 MG Injection,3,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ceftriaxone%22&limit=1
+anastrozole,199224,anastrozole 1 MG Oral Tablet,3,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22anastrozole%22&limit=1
+amlodipine / hydrochlorothiazide / olmesartan oral tablet,999970,amlodipine / hydrochlorothiazide / olmesartan Oral Tablet [Tribenzor],3,4,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22amlodipine%22&limit=1
+quinapril,312749;314203,quinapril 20 MG Oral Tablet,3,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22quinapril%22&limit=1
+tenecteplase,313212,tenecteplase 50 MG Injection,3,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tenecteplase%22&limit=1
+memantine hydrochloride,996740,Memantine hydrochloride 2 MG/ML Oral Solution,3,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22memantine+hydrochloride%22&limit=1
+remdesivir,2284960,remdesivir 100 MG Injection,3,20,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22remdesivir%22&limit=1
+insulin lispro,865098,Insulin Lispro 100 UNT/ML Injectable Solution [Humalog],3,1,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22insulin+lispro%22&limit=1
+fluticasone furoate,1547660;1547672,30 ACTUAT fluticasone furoate 0.1 MG/ACTUAT Dry Powder Inhaler [Arnuity],3,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22fluticasone+furoate%22&limit=1
+emtricitabine / tenofovir disoproxil fumarate,476556,emtricitabine 200 MG / tenofovir disoproxil fumarate 300 MG Oral Tablet,3,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22emtricitabine%22&limit=1
+doxorubicin hydrochloride,1790099,10 ML Doxorubicin Hydrochloride 2 MG/ML Injection,3,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22doxorubicin+hydrochloride%22&limit=1
+chloroquine phosphate,1116758,chloroquine phosphate 500 MG Oral Tablet,2,5,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22chloroquine+phosphate%22&limit=1
+donepezil hydrochloride,997223,Donepezil hydrochloride 10 MG Oral Tablet,2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22donepezil+hydrochloride%22&limit=1
+tacrine,313185,Tacrine 10 MG Oral Capsule,2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tacrine%22&limit=1
+telmisartan,205305;213432,telmisartan 80 MG Oral Tablet [Micardis],2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22telmisartan%22&limit=1
+raltegravir,744842,raltegravir 400 MG Oral Tablet,2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22raltegravir%22&limit=1
+ritonavir,317150,ritonavir 100 MG Oral Capsule,2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ritonavir%22&limit=1
+mometasone furoate,1536148;746815,60 ACTUAT mometasone furoate 0.22 MG/ACTUAT Dry Powder Inhaler [Asmanex],2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22mometasone+furoate%22&limit=1
+letrozole,200064,letrozole 2.5 MG Oral Tablet,2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22letrozole%22&limit=1
+naltrexone hydrochloride,1483744,Naltrexone hydrochloride 50 MG Oral Tablet,2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22naltrexone+hydrochloride%22&limit=1
+liraglutide,897122,3 ML liraglutide 6 MG/ML Pen Injector,2,3,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22liraglutide%22&limit=1
+ezetimibe / simvastatin,476350,ezetimibe 10 MG / simvastatin 40 MG Oral Tablet,2,1,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22ezetimibe%22&limit=1
+fosamprenavir,402109,fosamprenavir 700 MG Oral Tablet,2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22fosamprenavir%22&limit=1
+bisoprolol fumarate,854905,bisoprolol fumarate 5 MG Oral Tablet,2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22bisoprolol+fumarate%22&limit=1
+aztreonam,1664986,Aztreonam 2000 MG Injection,2,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22aztreonam%22&limit=1
+glycopyrrolate,1437975,glycopyrrolate 1.5 MG Oral Tablet [Glycate],2,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22glycopyrrolate%22&limit=1
+atropine sulfate,1190766,atropine sulfate 0.31 MG/ML Ophthalmic Solution,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22atropine+sulfate%22&limit=1
+amlodipine / hydrochlorothiazide / olmesartan medoxomil,999998,amlodipine 5 MG / hydrochlorothiazide 12.5 MG / olmesartan medoxomil 40 MG [Tribenzor],1,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22amlodipine%22&limit=1
+carvedilol phosphate,860518,24 HR carvedilol phosphate 20 MG Extended Release Oral Capsule [Coreg],1,1,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22carvedilol+phosphate%22&limit=1
+dornase alfa,205532,dornase alfa 1 MG/ML Inhalation Solution [Pulmozyme],1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22dornase+alfa%22&limit=1
+cobicistat / elvitegravir / emtricitabine / tenofovir disoproxil fumarate,1306292,cobicistat 150 MG / elvitegravir 150 MG / emtricitabine 200 MG / tenofovir disoproxil fumarate 300 MG Oral Tablet,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cobicistat%22&limit=1
+cobicistat / elvitegravir / emtricitabine / tenofovir alafenamide,1721613,cobicistat 150 MG / elvitegravir 150 MG / emtricitabine 200 MG / tenofovir alafenamide 10 MG Oral Tablet,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cobicistat%22&limit=1
+denosumab,993452,1 ML denosumab 60 MG/ML Prefilled Syringe,1,4,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22denosumab%22&limit=1
+bictegravir / emtricitabine / tenofovir alafenamide,1999667,bictegravir 50 MG / emtricitabine 200 MG / tenofovir alafenamide 25 MG Oral Tablet,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22bictegravir%22&limit=1
+canagliflozin,1373463,canagliflozin 100 MG Oral Tablet,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22canagliflozin%22&limit=1
+cefdinir,200346,cefdinir 300 MG Oral Capsule,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22cefdinir%22&limit=1
+hydroxychloroquine sulfate,979092,Hydroxychloroquine Sulfate 200 MG Oral Tablet,1,13,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22hydroxychloroquine+sulfate%22&limit=1
+methadone hydrochloride,864706,methadone hydrochloride 10 MG Oral Tablet,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22methadone+hydrochloride%22&limit=1
+lamivudine / tenofovir disoproxil fumarate,2003249,lamivudine 300 MG / tenofovir disoproxil fumarate 300 MG Oral Tablet,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22lamivudine%22&limit=1
+levalbuterol,745791,200 ACTUAT levalbuterol 0.045 MG/ACTUAT Metered Dose Inhaler,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22levalbuterol%22&limit=1
+levofloxacin,199885,levofloxacin 500 MG Oral Tablet,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22levofloxacin%22&limit=1
+pitavastatin calcium,861650,pitavastatin calcium 2 MG Oral Tablet [Livalo],1,1,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22pitavastatin+calcium%22&limit=1
+pancreatin,198767,Pancreatin 600 MG Oral Tablet,1,0,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22pancreatin%22&limit=1
+tocilizumab,1657981,20 ML tocilizumab 20 MG/ML Injection,1,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22tocilizumab%22&limit=1
+zoledronic acid,1114085,100 ML zoledronic acid 0.04 MG/ML Injection,1,2,https://api.fda.gov/drug/label.json?search=openfda.generic_name:%22zoledronic+acid%22&limit=1

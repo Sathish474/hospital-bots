@@ -1,0 +1,79 @@
+physician_id,name,gender,department,hospital,admissions_handled
+DR0001,Dr. Laura Irizarry,F,Addiction Medicine,Synthetica General Hospital,191
+DR0002,Dr. Shawnna Daniel,F,Addiction Medicine,Synthetica General Hospital,194
+DR0003,Dr. Antonia Hackett,M,Addiction Medicine,Synthetica General Hospital,190
+DR0004,Dr. Estell Barton,F,Addiction Medicine,Synthetica General Hospital,215
+DR0005,Dr. Yoshie Langosh,F,Addiction Medicine,Synthetica General Hospital,182
+DR0006,Dr. Jazmin Walker,F,Addiction Medicine,Synthetica General Hospital,210
+DR0007,Dr. Greg Corkery,M,Cardiac Surgery,Synthetica General Hospital,23
+DR0008,Dr. Tamala Fahey,F,Cardiac Surgery,Synthetica General Hospital,27
+DR0009,Dr. Lilian Beer,F,Cardiac Surgery,Synthetica General Hospital,45
+DR0010,Dr. Eldora Langosh,F,Cardiac Surgery,Synthetica General Hospital,41
+DR0011,Dr. Kimberlie Kertzmann,F,Cardiac Surgery,Synthetica General Hospital,47
+DR0012,Dr. Guadalupe Hodkiewicz,M,Cardiac Surgery,Synthetica General Hospital,35
+DR0013,Dr. Kylee Romaguera,F,Cardiology,Synthetica General Hospital,19
+DR0014,Dr. Bennett Hartmann,M,Cardiology,Synthetica General Hospital,24
+DR0015,Dr. Earl Hilpert,M,Cardiology,Synthetica General Hospital,18
+DR0016,Dr. Josefina O'Connell,F,Cardiology,Synthetica General Hospital,18
+DR0017,Dr. Antone Klocko,M,Cardiology,Synthetica General Hospital,18
+DR0018,Dr. Miguel Roberts,M,Cardiology,Synthetica General Hospital,17
+DR0019,Dr. Sheldon Hoeger,M,Emergency Medicine,Synthetica General Hospital,467
+DR0020,Dr. Margarita Abbott,F,Emergency Medicine,Synthetica General Hospital,448
+DR0021,Dr. Simone Harris,F,Emergency Medicine,Synthetica General Hospital,440
+DR0022,Dr. Emerald Mohr,F,Emergency Medicine,Synthetica General Hospital,415
+DR0023,Dr. Rachael Moore,F,Emergency Medicine,Synthetica General Hospital,437
+DR0024,Dr. Josef Miller,M,Emergency Medicine,Synthetica General Hospital,442
+DR0025,Dr. Clement Gleason,M,General Medicine,Synthetica General Hospital,25
+DR0026,Dr. Cecila Bernhard,F,General Medicine,Synthetica General Hospital,22
+DR0027,Dr. Alfredo Reichel,M,General Medicine,Synthetica General Hospital,31
+DR0028,Dr. Enola Schinner,F,General Medicine,Synthetica General Hospital,30
+DR0029,Dr. Wes King,M,General Medicine,Synthetica General Hospital,40
+DR0030,Dr. Lucien Howe,M,General Medicine,Synthetica General Hospital,28
+DR0031,Dr. Nicolas Kuhlman,M,General Surgery,Synthetica General Hospital,22
+DR0032,Dr. Regan Weber,F,General Surgery,Synthetica General Hospital,14
+DR0033,Dr. Lizette Lebsack,F,General Surgery,Synthetica General Hospital,19
+DR0034,Dr. Fidel Swift,M,General Surgery,Synthetica General Hospital,21
+DR0035,Dr. Malcolm Kuvalis,M,General Surgery,Synthetica General Hospital,15
+DR0036,Dr. Zonia Schroeder,F,General Surgery,Synthetica General Hospital,21
+DR0037,Dr. Leif Dare,M,Intensive Care,Synthetica General Hospital,6
+DR0038,Dr. Soraya Cormier,F,Intensive Care,Synthetica General Hospital,8
+DR0039,Dr. Paul Daugherty,M,Intensive Care,Synthetica General Hospital,8
+DR0040,Dr. Luba Littel,F,Intensive Care,Synthetica General Hospital,17
+DR0041,Dr. Euna Welch,F,Intensive Care,Synthetica General Hospital,11
+DR0042,Dr. Dolores Salinas,F,Intensive Care,Synthetica General Hospital,13
+DR0043,Dr. Prince Mraz,M,Neurology,Synthetica General Hospital,54
+DR0044,Dr. Maryjane White,F,Neurology,Synthetica General Hospital,71
+DR0045,Dr. Melida Mayert,F,Neurology,Synthetica General Hospital,84
+DR0046,Dr. Fiona Bashirian,F,Neurology,Synthetica General Hospital,75
+DR0047,Dr. Karey Kerluke,F,Neurology,Synthetica General Hospital,78
+DR0048,Dr. Cleotilde Mills,F,Neurology,Synthetica General Hospital,67
+DR0049,Dr. Royce Goldner,M,Obstetrics,Synthetica General Hospital,244
+DR0050,Dr. Catherina Schulist,F,Obstetrics,Synthetica General Hospital,253
+DR0051,Dr. Josue Flatley,M,Obstetrics,Synthetica General Hospital,247
+DR0052,Dr. Emory Sawayn,M,Obstetrics,Synthetica General Hospital,230
+DR0053,Dr. Carmen Kautzer,M,Obstetrics,Synthetica General Hospital,256
+DR0054,Dr. Cherryl Hoppe,F,Obstetrics,Synthetica General Hospital,237
+DR0055,Dr. Janet Crooks,F,Oncology,Synthetica General Hospital,108
+DR0056,Dr. King Predovic,M,Oncology,Synthetica General Hospital,114
+DR0057,Dr. Isidro Kling,M,Oncology,Synthetica General Hospital,99
+DR0058,Dr. Nieves Johnston,F,Oncology,Synthetica General Hospital,101
+DR0059,Dr. Javier Sánchez,M,Oncology,Synthetica General Hospital,101
+DR0060,Dr. Wade Toy,M,Oncology,Synthetica General Hospital,115
+DR0061,Dr. Victoria Altamirano,F,Orthopedics,Synthetica General Hospital,140
+DR0062,Dr. Ileen Casper,F,Orthopedics,Synthetica General Hospital,126
+DR0063,Dr. Tamisha Wilderman,F,Orthopedics,Synthetica General Hospital,127
+DR0064,Dr. Ronny Little,M,Orthopedics,Synthetica General Hospital,146
+DR0065,Dr. Clyde Schroeder,M,Orthopedics,Synthetica General Hospital,123
+DR0066,Dr. Jerrod Denesik,M,Orthopedics,Synthetica General Hospital,115
+DR0067,Dr. Gabriela Nolan,F,Pulmonology,Synthetica General Hospital,64
+DR0068,Dr. Delmer Nolan,M,Pulmonology,Synthetica General Hospital,68
+DR0069,Dr. Thad Baumbach,M,Pulmonology,Synthetica General Hospital,61
+DR0070,Dr. Dana Wilkinson,F,Pulmonology,Synthetica General Hospital,56
+DR0071,Dr. Xuan Feest,F,Pulmonology,Synthetica General Hospital,53
+DR0072,Dr. Tamra Kerluke,F,Pulmonology,Synthetica General Hospital,58
+DR0073,Dr. Phillip Kunze,M,Transplant Surgery,Synthetica General Hospital,17
+DR0074,Dr. Robert Nicolas,M,Transplant Surgery,Synthetica General Hospital,11
+DR0075,Dr. Loise Keebler,F,Transplant Surgery,Synthetica General Hospital,11
+DR0076,Dr. Clementine Jakubowski,F,Transplant Surgery,Synthetica General Hospital,15
+DR0077,Dr. Carlos Salas,M,Transplant Surgery,Synthetica General Hospital,19
+DR0078,Dr. Junior Pacocha,M,Transplant Surgery,Synthetica General Hospital,22
