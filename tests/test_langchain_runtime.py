@@ -1,6 +1,7 @@
 import importlib.util
 import json
 import unittest
+from unittest.mock import patch
 
 from hospital_bots.agent_tools import AgentTool, ToolRegistry
 from hospital_bots.langchain_runtime import registry_to_langchain_tools
@@ -32,7 +33,9 @@ class LangChainRuntimeTests(unittest.TestCase):
 
         self.assertEqual(tool.name, "lookup")
         self.assertEqual(tool.args, {"record_id": {"type": "string"}})
-        self.assertEqual(json.loads(tool.invoke({"record_id": "P1"})), {"record_id": "P1"})
+        with patch.dict("os.environ", {"LANGSMITH_TRACING": "false"}):
+            result = tool.invoke({"record_id": "P1"})
+        self.assertEqual(json.loads(result), {"record_id": "P1"})
 
 
 if __name__ == "__main__":

@@ -120,9 +120,20 @@ missing values rather than silently treating them as negative findings.
 - `HospitalAdminAgent` receives only administrative reporting tools.
 - `HospitalDoctorAgent` receives patient/stay lookup, note retrieval, and
   cited knowledge search tools.
-- The Streamlit chat UI uses LangChain's `create_agent`, with the existing
-  tool registries adapted to LangChain tools. The doctor agent requires the
-  Pinecone namespaces to be populated.
+- The local Flask UI uses LangChain's `create_agent`, with the existing tool
+  registries adapted to LangChain tools. It serves a custom HTML/CSS/JavaScript
+  page and reports tools and estimated API usage per answer.
+- An alternate Streamlit UI uses the same LangChain runtime. Streamlit also
+  serves a local browser page, but Flask provides more control over the custom
+  frontend.
+- A LangGraph receptionist routes each request to the admin or doctor graph
+  using structured intent classification. Users may override routing in either
+  UI; ambiguous, mixed-specialist, and unsupported requests are clarified
+  instead of exposing both toolsets to a single agent. Doctor/Pinecone resources
+  are initialized lazily only when a doctor request is routed.
+- Automatic routing adds a model call; its reported token usage and estimated
+  cost are included with the specialist turn.
+- The doctor agent requires the Pinecone namespaces to be populated.
 - LangSmith tracing records LangChain runs when configured. Treat traces as
   potentially containing patient-related prompts and tool results; use only
   synthetic data unless the required approvals are in place.
@@ -137,11 +148,14 @@ missing values rather than silently treating them as negative findings.
   general knowledge. Include record/source references in the response.
 - Keep both agents read-only for this POC; there is no chart write-back.
 
-### 6. Evaluate before expanding (formal evaluations not implemented yet)
+### 6. Initial LangSmith evaluation
 
-- Create a small fixed set of representative questions with expected
-  admissions/patients and source records, including the heart-related,
-  length-of-stay example.
+- `hospital-bots-evaluate` creates the versioned
+  `hospital-bots-poc-eval-v1` dataset once and reuses it for later runs.
+- The starter dataset covers 2024 admission totals by department and a
+  synthetic patient profile. Reference answers are read from SQLite.
+- The command evaluates both agent targets with an OpenEvals correctness judge
+  and publishes each run as a LangSmith experiment.
 - Test SQL filters and joins independently from the LLM.
 - Test retrieval relevance (for example, whether the expected note or
   knowledge answer appears in the top results), knowledge citations, and
@@ -151,8 +165,9 @@ missing values rather than silently treating them as negative findings.
 - Use only the synthetic data for these tests. The notes are generated
   examples, and the knowledge base contains older reference material; neither
   should be treated as clinical ground truth.
-- LangSmith tracing is observability, not evaluation. Add a curated dataset and
-  evaluators before describing the project as measuring answer quality.
+- LangSmith tracing is observability, not evaluation. The initial benchmark is
+  intentionally small and does not yet measure semantic-search retrieval,
+  citations, latency, or all error/abstention paths.
 
 ## POC request flow
 

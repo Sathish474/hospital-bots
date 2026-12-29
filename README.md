@@ -1,8 +1,8 @@
 # Hospital Bots
 
-A Python project for building agent bots to support hospital administrators and
-doctors. The initial scaffold is intentionally small; domain workflows and
-integrations can be added as requirements become clearer.
+A local proof of concept for hospital administrator and doctor agents. It
+combines structured SQLite lookups with Pinecone semantic retrieval and offers
+both a custom Flask web interface and an optional Streamlit interface.
 
 ## Getting started
 
@@ -11,17 +11,38 @@ Requires Python 3.11 or newer.
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e ".[ingestion,agent-ui]"
+python -m pip install -e ".[flask-ui]"
 hospital-bots-load-data
+hospital-bots-web
+```
+
+Open the local app at <http://127.0.0.1:5000>. The Flask UI is a custom
+HTML/CSS/JavaScript page. Its default Receptionist mode uses a LangGraph router
+to direct each question to `HospitalAdminAgent` or `HospitalDoctorAgent`; you
+can also select either specialist directly. The router only classifies intent
+and does not have access to specialist tools. Admin-only use does not initialize
+Pinecone; doctor requests that search notes or knowledge require completed
+vector ingestion. Each answer shows its route, tools, and estimated API cost,
+including the router model call when automatic routing is used. Pinecone hosting
+and query charges are not included in the estimate.
+
+Streamlit also serves a local browser UI and supports the same receptionist and
+specialist routing modes:
+
+```bash
+python -m pip install -e ".[agent-ui]"
 streamlit run src/hospital_bots/web_app.py
 ```
 
-The Streamlit UI lets you switch between `HospitalAdminAgent` and
-`HospitalDoctorAgent`. The Doctor agent also uses the Pinecone index, so finish
-vector ingestion before starting it. Both agents use LangChain's `create_agent`
-with the OpenAI chat model configured by `OPENAI_CHAT_MODEL` (default:
-`gpt-4o-mini`). The UI reports tools used and estimated OpenAI token costs for
-each answer; Pinecone hosting and query charges are not included.
+The Flask UI keeps chat history in memory for the lifetime of the local server
+process. Restarting the server clears conversations. It binds to `127.0.0.1`
+by default; configure `HOSPITAL_BOTS_WEB_HOST` and
+`HOSPITAL_BOTS_WEB_PORT` only if you intentionally want a different address.
+In automatic mode the router classifies each turn as admin, doctor, or clarify.
+Ambiguous, mixed-specialist, and out-of-scope requests receive a clarification
+question instead of being sent to a specialist. Admin and doctor tool
+permissions remain separate, and each specialist keeps its own model-message
+history within the shared visible conversation.
 
 The existing `hospital-bots --agent admin|doctor` command remains available as
 a terminal chat using the original direct OpenAI tool-calling loop.
@@ -32,6 +53,7 @@ Add these settings to the project-root `.env` file to trace agent runs:
 
 ```dotenv
 LANGSMITH_API_KEY=your-langsmith-api-key
+LANGSMITH_ENDPOINT=https://aws.api.smith.langchain.com
 LANGSMITH_PROJECT=hospital-bots-poc
 LANGSMITH_TRACING=true
 ```
@@ -53,8 +75,29 @@ mispricing it. See the [OpenAI API pricing page](https://developers.openai.com/a
 when configuring rates.
 
 LangSmith tracing provides observability; it does not by itself run formal
-evaluations or score answer quality. A benchmark dataset and evaluators remain
-future work.
+evaluations or score answer quality. To create a synthetic benchmark dataset
+and run an OpenEvals correctness judge, install the evaluation dependencies and
+run:
+
+```bash
+python -m pip install -e ".[evaluation]"
+hospital-bots-load-data
+hospital-bots-evaluate
+```
+
+The command creates the versioned `hospital-bots-poc-eval-v1` dataset in
+LangSmith the first time it runs, then reuses it for later experiments. It
+includes a 2024 admissions-by-department example and a synthetic patient
+profile example. Reports appear as LangSmith experiments; each run calls the
+agent model and an LLM judge, so it can incur OpenAI and LangSmith usage costs.
+Configure `LANGSMITH_API_KEY` and `OPENAI_API_KEY` in `.env`. The LangSmith
+endpoint defaults to `https://aws.api.smith.langchain.com` when a key is
+present; an explicit `LANGSMITH_ENDPOINT` value takes precedence. The doctor
+agent also requires the configured Pinecone index to exist.
+
+Use `--dataset-name`, `--experiment-prefix`, `--chat-model`, and `--judge-model`
+to customize a run. Use `--help` for all options. The dataset contains
+synthetic data only; do not add real patient information.
 
 Run the tests with:
 
@@ -138,8 +181,11 @@ so semantic search is scoped to the structured cohort instead of all notes.
 - `src/hospital_bots/agent.py` — legacy direct OpenAI tool-calling loop
 - `src/hospital_bots/agents.py` — admin and doctor agent prompts/configuration
 - `src/hospital_bots/cli.py` — interactive chat CLI
+- `src/hospital_bots/chat_runtime.py` — shared LangChain turn, usage, and cost handling
+- `src/hospital_bots/flask_app.py` — local Flask API and application entry point
+- `src/hospital_bots/templates/` and `src/hospital_bots/static/` — custom web UI
 - `src/hospital_bots/langchain_runtime.py` — adapters for LangChain agents/tools
-- `src/hospital_bots/web_app.py` — Streamlit chat UI with usage and tracing
+- `src/hospital_bots/web_app.py` — alternate Streamlit chat UI
 - `src/hospital_bots/costs.py` — token-based API cost estimates
 - `src/hospital_bots/data_store.py` — CSV-to-SQLite staging loader
 - `src/hospital_bots/structured_tools.py` — read-only admin and patient data tools

@@ -24,9 +24,29 @@ agent-ui = [
     "langsmith>=0.4",
     "streamlit>=1.40",
 ]
+flask-ui = [
+    "flask>=3.0",
+    "openai>=1.30",
+    "pinecone>=5.0",
+    "python-dotenv>=1.0",
+    "langchain>=1.0,<2.0",
+    "langchain-openai>=1.0",
+    "langsmith>=0.4",
+]
+evaluation = [
+    "openai>=1.30",
+    "pinecone>=5.0",
+    "python-dotenv>=1.0",
+    "langchain>=1.0,<2.0",
+    "langchain-openai>=1.0",
+    "langsmith>=0.4",
+    "openevals>=0.1",
+]
 
 [project.scripts]
 hospital-bots = "hospital_bots.cli:main"
+hospital-bots-web = "hospital_bots.flask_app:main"
+hospital-bots-evaluate = "hospital_bots.evaluation:main"
 hospital-bots-ingest-vectors = "hospital_bots.ingest_vectors:main"
 hospital-bots-load-data = "hospital_bots.load_data:main"
 
